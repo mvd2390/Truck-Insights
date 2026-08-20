@@ -1,0 +1,28 @@
+﻿backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+exports/*
+backups/*
+.env
+frontend/node_modules/
+frontend/dist/
+
+!exports/.gitkeep
+!backups/.gitkeep
+!data/.gitkeep
+*.tsbuildinfo
+release/
+scripts/*.log
+data/*.pid
+data/*.log
+.claude/
+
+# Local planning doc, not for the public repo
+Cost Per Kilometer app .docx
+*.docx

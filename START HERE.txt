@@ -1,0 +1,33 @@
+TRUCK INSIGHTS - START HERE
+===========================
+
+WHAT THIS IS
+  A simple app that runs only on this computer to track your trucks'
+  running costs per kilometre. Nothing is sent to the internet.
+
+FIRST TIME ON THIS COMPUTER
+  1. Install Python 3.10 or newer from python.org.
+     IMPORTANT: on the first install screen, tick "Add Python to PATH".
+  2. Double-click  "Setup First Time.bat"  and wait for it to finish.
+     (This step needs the internet once, to install the app's parts.)
+
+EVERY DAY AFTER THAT
+  - Double-click  "Start Truck Insights.bat"  to open the app in your browser.
+  - Double-click  "Stop Truck Insights.bat"   when you are finished.
+
+YOUR DATA
+  Everything you enter is stored in the "data" folder on this computer.
+  The app starts empty so you can enter your own trucks and information.
+  Make a backup from the Reports page before deleting or cleaning up records.
+
+GETTING STARTED INSIDE THE APP
+  1. Operations -> Trucks    : add your trucks.
+  2. Operations -> Drivers   : add your drivers.
+  3. Operations -> Routes    : add your regular routes with distances.
+  4. Then add Trips, Fuel, and Costs as they happen.
+  5. The Dashboard shows cost per kilometre automatically.
+
+NEED MORE HELP
+  Open the "docs" folder:
+    - USER_GUIDE.md        how to use the app
+    - TROUBLESHOOTING.md   what to do if something does not work
